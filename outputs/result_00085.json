@@ -1,0 +1,20 @@
+{
+  "merchant": "CION BLOCK",
+  "date": null,
+  "time": null,
+  "items": [
+    {
+      "name": "118 Round Wagyu 1gr",
+      "price": "47.200"
+    },
+    {
+      "name": "1 Wagyu Rice Box",
+      "price": "10.000"
+    }
+  ],
+  "subtotal": 57.2,
+  "tax": null,
+  "total": 57.2,
+  "currency": null,
+  "raw_text": "CION BLOCK\n118 Round Wagyu 1gr\n47.200\n1 Wagyu Rice Box\n10.000\nSubtotal\n57.200\nTOTAL\n57.200\nBCA\n57.200"
+}
